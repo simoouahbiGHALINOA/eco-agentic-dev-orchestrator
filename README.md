@@ -1,24 +1,42 @@
 # ECO-SYS Agentic Dev Orchestrator
 
-A local, deterministic workflow prototype for turning developer inputs into reviewable project steps.
+> A local starter for Agentic Dev Orchestrator in AI-assisted developer workflows.
 
-This repository is a runnable Node.js 22 starter with a local browser UI, health endpoint, deterministic demo, tests, and CI. It uses no external services or credentials.
+## What this repository is for
 
-## Requirements
+This repository is the ECO-SYS starting point for **Agentic Dev Orchestrator**. Its focus is planning a developer request as a small, reviewable set of steps before implementation. Use it to explore the problem area, add domain rules, and validate changes locally.
 
-- Node.js 22 or newer
-- npm 10 or newer
+## What it can do today
 
-## Install and run
+The browser demo returns a fixed example plan. The exported `buildPlan(prompt)` validates a prompt and returns four deterministic steps; it does not call an AI model or generate source code.
+
+## What you will find
+
+- `src/core.js` — tested domain helpers for the developer workflow demo.
+- `server.mjs` — a small Node.js HTTP server with a browser UI and JSON endpoints.
+- `public/` — the local interface and its styles.
+- `test/core.test.js` — unit and HTTP tests.
+- `docs/` — architecture and development notes.
+- `.github/workflows/ci.yml` — install, lint, build, and test checks.
+
+## What solution you get
+
+A repeatable starting point for planning AI-assisted engineering work, with tests around prompt validation and the HTTP demo.
+
+The local app exposes `GET /api/health` for readiness and `GET /api/demo` for the deterministic example. The browser button runs that same example.
+
+## Run it
+
+Requirements: Node.js 22+ and npm 10+.
 
 ```sh
 npm ci
 npm run dev
 ```
 
-Open [http://127.0.0.1:4173](http://127.0.0.1:4173) and select **Run local demo**.
+Open [http://127.0.0.1:4173](http://127.0.0.1:4173).
 
-## Quality checks
+Run the checks before changing or sharing the starter:
 
 ```sh
 npm run lint
@@ -26,10 +44,10 @@ npm run build
 npm test
 ```
 
-The HTTP health check is available at `/api/health`; the deterministic sample is available at `/api/demo`.
+## Next steps
 
-## Scope and safety
+Add a model/provider adapter only when needed, keep generated changes reviewable, and add tests for any new planning behavior.
 
-This is a starter, not a production implementation. The demo is local and deterministic. Security examples inspect sample configuration only. Compute examples simulate scheduling. System and firmware examples validate manifests read-only and do not write to hardware.
+## Scope
 
-See [architecture notes](docs/ARCHITECTURE.md) and [development guide](docs/DEVELOPMENT.md).
+This is a functional starter, not a production-ready platform. It uses no external services, credentials, database, or hardware. Add integrations only with explicit configuration, tests, and operational documentation.
