@@ -1,13 +1,13 @@
 {
   "method": "first-party source file bytes",
-  "totalSourceBytes": 396674,
+  "totalSourceBytes": 387701,
   "languages": [
     {
       "name": "Rust",
       "extension": ".rs",
       "starterDirectory": "starters/rust",
       "fileCount": 1,
-      "sourceBytes": 3042,
+      "sourceBytes": 2932,
       "actualPercent": 0.8,
       "equalPercent": 12.5
     },
@@ -16,7 +16,7 @@
       "extension": ".go",
       "starterDirectory": "starters/go",
       "fileCount": 2,
-      "sourceBytes": 2721,
+      "sourceBytes": 2599,
       "actualPercent": 0.7,
       "equalPercent": 12.5
     },
@@ -25,7 +25,7 @@
       "extension": ".py",
       "starterDirectory": "starters/python",
       "fileCount": 4,
-      "sourceBytes": 6368,
+      "sourceBytes": 6161,
       "actualPercent": 1.6,
       "equalPercent": 12.5
     },
@@ -34,7 +34,7 @@
       "extension": ".ts, .tsx",
       "starterDirectory": "starters/typescript",
       "fileCount": 28,
-      "sourceBytes": 210874,
+      "sourceBytes": 205820,
       "actualPercent": 53.1,
       "equalPercent": 12.5
     },
@@ -43,7 +43,7 @@
       "extension": ".js, .mjs, .cjs",
       "starterDirectory": "starters/javascript",
       "fileCount": 8,
-      "sourceBytes": 71831,
+      "sourceBytes": 70014,
       "actualPercent": 18.1,
       "equalPercent": 12.5
     },
@@ -52,8 +52,8 @@
       "extension": ".sql",
       "starterDirectory": "starters/sql",
       "fileCount": 5,
-      "sourceBytes": 2224,
-      "actualPercent": 0.6,
+      "sourceBytes": 2153,
+      "actualPercent": 0.5,
       "equalPercent": 12.5
     },
     {
@@ -61,8 +61,8 @@
       "extension": ".css",
       "starterDirectory": "starters/css",
       "fileCount": 7,
-      "sourceBytes": 97493,
-      "actualPercent": 24.6,
+      "sourceBytes": 95961,
+      "actualPercent": 24.7,
       "equalPercent": 12.5
     },
     {
@@ -70,7 +70,7 @@
       "extension": ".html, .htm",
       "starterDirectory": "starters/html",
       "fileCount": 2,
-      "sourceBytes": 2121,
+      "sourceBytes": 2061,
       "actualPercent": 0.5,
       "equalPercent": 12.5
     }
