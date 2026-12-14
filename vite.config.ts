@@ -6,7 +6,7 @@ import react from '@vitejs/plugin-react';
 const projectRoot = fileURLToPath(new URL('.', import.meta.url));
 
 export default defineConfig({
-  base: '/',
+  base: '/eco-agentic-dev-orchestrator/',
   plugins: [react()],
   build: {
     chunkSizeWarningLimit: 700,
