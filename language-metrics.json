@@ -1,6 +1,6 @@
 {
   "method": "first-party source file bytes",
-  "totalSourceBytes": 387701,
+  "totalSourceBytes": 238366,
   "languages": [
     {
       "name": "Rust",
@@ -8,7 +8,7 @@
       "starterDirectory": "starters/rust",
       "fileCount": 1,
       "sourceBytes": 2932,
-      "actualPercent": 0.8,
+      "actualPercent": 1.2,
       "equalPercent": 12.5
     },
     {
@@ -17,7 +17,7 @@
       "starterDirectory": "starters/go",
       "fileCount": 2,
       "sourceBytes": 2599,
-      "actualPercent": 0.7,
+      "actualPercent": 1.1,
       "equalPercent": 12.5
     },
     {
@@ -26,16 +26,16 @@
       "starterDirectory": "starters/python",
       "fileCount": 4,
       "sourceBytes": 6161,
-      "actualPercent": 1.6,
+      "actualPercent": 2.6,
       "equalPercent": 12.5
     },
     {
       "name": "TypeScript",
       "extension": ".ts, .tsx",
       "starterDirectory": "starters/typescript",
-      "fileCount": 28,
-      "sourceBytes": 205820,
-      "actualPercent": 53.1,
+      "fileCount": 18,
+      "sourceBytes": 82935,
+      "actualPercent": 34.8,
       "equalPercent": 12.5
     },
     {
@@ -44,7 +44,7 @@
       "starterDirectory": "starters/javascript",
       "fileCount": 8,
       "sourceBytes": 70014,
-      "actualPercent": 18.1,
+      "actualPercent": 29.4,
       "equalPercent": 12.5
     },
     {
@@ -53,16 +53,16 @@
       "starterDirectory": "starters/sql",
       "fileCount": 5,
       "sourceBytes": 2153,
-      "actualPercent": 0.5,
+      "actualPercent": 0.9,
       "equalPercent": 12.5
     },
     {
       "name": "CSS",
       "extension": ".css",
       "starterDirectory": "starters/css",
-      "fileCount": 7,
-      "sourceBytes": 95961,
-      "actualPercent": 24.7,
+      "fileCount": 6,
+      "sourceBytes": 69511,
+      "actualPercent": 29.1,
       "equalPercent": 12.5
     },
     {
@@ -71,7 +71,7 @@
       "starterDirectory": "starters/html",
       "fileCount": 2,
       "sourceBytes": 2061,
-      "actualPercent": 0.5,
+      "actualPercent": 0.9,
       "equalPercent": 12.5
     }
   ]
